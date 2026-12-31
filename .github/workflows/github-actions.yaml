@@ -11,7 +11,7 @@ jobs:
       - name: Check out repository code
         uses: actions/checkout@v6
       - name: Run ESLint
-        run: eslint . --ext .js:
+        run: eslint . --ext .js,.jsx,.ts,.tsxn
       #- run: echo "💡 The ${{ github.repository }} repository has been cloned to the runner."
       # - run: echo "🖥️ The workflow is now ready to test your code on the runner."
       # - name: List files in the repository
